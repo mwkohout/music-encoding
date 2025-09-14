@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
-  <meiHead>
-    <fileDesc>
-      <titleStmt>
-        <title>Example of a Minimal header</title>
-        <title>Der Abendstern: an electronic transcription</title>
-        <composer>
-          <persName role="creator" codedval="118611666" auth="GND" auth.uri="http://d-nb.info/gnd/">Robert Schumann</persName>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1" xml:id="Example_MinimalHeader">
+  <meiHead xml:id="mei_head_id">
+    <fileDesc xml:id="fileDesc1">
+      <titleStmt xml:id="titleStmt1">
+        <title xml:id="title1">Example of a Minimal header</title>
+        <title xml:id="title2">Der Abendstern: an electronic transcription</title>
+        <composer xml:id="composer1">
+          <persName role="creator" codedval="118611666" auth="GND" auth.uri="http://d-nb.info/gnd/" xml:id="composer_person">Robert Schumann</persName>
         </composer>
-        <respStmt>
-          <persName role="encoder">John Doe</persName>
+        <respStmt xml:id="resp1">
+          <persName role="encoder" xml:id="encoder_person">John Doe</persName>
         </respStmt>
       </titleStmt>
-      <pubStmt>
+      <pubStmt xml:id="pub_stmt">
         <unpub>Incomplete!</unpub>
       </pubStmt>
     </fileDesc>
@@ -83,5 +83,5 @@
       </change>
     </revisionDesc>
   </meiHead>
-  <music/>
+  <music xml:id="music_id"/>
 </mei>

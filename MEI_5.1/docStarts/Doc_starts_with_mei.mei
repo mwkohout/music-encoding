@@ -2,15 +2,15 @@
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
-  <meiHead>
-    <fileDesc>
-      <titleStmt>
-        <title>Document start with mei root element</title>
-        <composer>
-          <persName role="composer">Robert Schumann</persName>
+  <meiHead xml:id="meiHead1">
+    <fileDesc xml:id="fileDesc1">
+      <titleStmt xml:id="titleStmt1">
+        <title xml:id="title1">Document start with mei root element</title>
+        <composer xml:id="composer">
+          <persName role="composer" xml:id="composer_robbie">Robert Schumann</persName>
         </composer>
       </titleStmt>
-      <pubStmt>
+      <pubStmt xml:id="pubStmt1">
         <unpub/>
       </pubStmt>
     </fileDesc>
@@ -398,28 +398,28 @@
       </change>
     </revisionDesc>
   </meiHead>
-  <music>
+  <music xml:id="music1">
     <body>
       <mdiv>
         <score>
           <scoreDef>
             <pgHead>
-              <title>2.
-                <lb/>SCHMETTERLING.</title>
+              <title xml:id="score_title">2.
+                <lb xml:id="score_title_lb_SCHMETTERLING"/>SCHMETTERLING.</title>
             </pgHead>
-            <staffGrp>
-              <staffDef n="1" lines="5" meter.count="3" meter.unit="8" clef.shape="G" clef.line="2" keysig="2s">
-                <label>Singstimme</label>
+            <staffGrp xml:id="score-staffgrp">
+              <staffDef n="1" lines="5" meter.count="3" meter.unit="8" clef.shape="G" clef.line="2" keysig="2s" xml:id="staffdef-n1-1">
+                <label xml:id="staffdef-label-Singstimme">Singstimme</label>
               </staffDef>
-              <staffGrp symbol="brace">
-                <label>Pianoforte</label>
-                <staffDef n="2" lines="5" meter.count="3" meter.unit="8" clef.shape="G" clef.line="2" keysig="2s"/>
-                <staffDef n="3" lines="5" meter.count="3" meter.unit="8" clef.shape="F" clef.line="4" keysig="2s"/>
+              <staffGrp symbol="brace" xml:id="staffgrp-piano">
+                <label xml:id="staffgrp-piano-label">Pianoforte</label>
+                <staffDef n="2" lines="5" meter.count="3" meter.unit="8" clef.shape="G" clef.line="2" keysig="2s" xml:id="staffgrp-piano-treble"/>
+                <staffDef n="3" lines="5" meter.count="3" meter.unit="8" clef.shape="F" clef.line="4" keysig="2s" xml:id="staffgrp-piano-bass"/>
               </staffGrp>
             </staffGrp>
           </scoreDef>
-          <section>
-            <measure n="0">
+          <section xml:id="section1">
+            <measure n="0" xml:id="measure-0">
               <staff n="1">
                 <layer>
                   <rest dur="8"/>
